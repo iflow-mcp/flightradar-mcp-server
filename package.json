@@ -1,8 +1,7 @@
 {
-  "name": "flightradar-mcp-server",
+  "name": "@iflow-mcp/flightradar-mcp-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for flight tracking and status information",
-  "private": true,
   "type": "module",
   "bin": {
     "flightradar-mcp-server": "./build/index.js"
